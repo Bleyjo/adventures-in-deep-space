@@ -6,6 +6,6 @@ The Terran Sector is one of the oldest and most densely populated regions of Cor
 
 # Sol System
 Sol lies at the heart of the Terran Sector and is the birthplace of the Terran civilisation.
-Terrans originate from Sol-3, locally known as Earth, a world once renowned for its lush landscapes and remarkably diverse ecosystems. The planet was abandoned following the outbreak of the Hellpox virus in [[The Galaxy/Timeline\|CSE 121]], a devastating pathogen that wiped out almost all life on the planet. Today, Earth remains largely uninhabited with various orbital stations still monitoring the planet and warding off starships that wander too close to Earth's orbit. 
+Terrans originate from Sol-3, locally known as Earth, a world once renowned for its lush landscapes and remarkably diverse ecosystems. The planet was abandoned following the outbreak of the Hellpox virus in [[The Galaxy/Timeline\|SE 121]], a devastating pathogen that wiped out almost all life on the planet. Today, Earth remains largely uninhabited with various orbital stations still monitoring the planet and warding off starships that wander too close to Earth's orbit. 
 
 The **[[Factions/Terran Conglomerate\|Terran Conglomerate]]** is headquartered on Sol-4, locally 'Mars', the most populous planet in the system. Its administrative headquarters are situated in New London, the planet's biggest city.
