@@ -3,7 +3,7 @@
 ---
 
 **Faction Type**: Federal Conglomerate
-**Capital**: New London, Sol-4 (Mars), [[Sectors/Terran Sector\|Terran Sector]]
+**Headquarters**: New London, Sol-4 (Mars), [[Sectors/Terran Sector\|Terran Sector]]
 **Affiliation**: [[The Galaxy/The Pact\|The Pact]]
 **Leader**: High Chancellor Lin May
 
